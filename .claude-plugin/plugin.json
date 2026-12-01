@@ -1,0 +1,11 @@
+{
+  "name": "zely",
+  "displayName": "Zely",
+  "description": "Crie chatbots de atendimento e analise os números do seu atendimento na Zely, conversando com o seu assistente.",
+  "version": "0.1.1",
+  "author": { "name": "Zely", "url": "https://zely.pro" },
+  "license": "UNLICENSED",
+  "homepage": "https://zely.pro",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://zely.pro/politicas-de-privacidade/"
+}
