@@ -10,6 +10,14 @@ Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa n
 - O conector do servidor MCP da Zely: `https://mcp.aws.zely.pro/mcp`.
 - Duas habilidades, em `skills/`: `criar-chatbot` e `analisar-atendimento`.
 
+## Exemplos do que pedir
+
+- “Como foi o atendimento no mês passado?”
+- “Quais atendentes demoram mais para responder?”
+- “Por que os clientes ficaram insatisfeitos este mês? Mostre alguns atendimentos.”
+- “Crie um chatbot de triagem com três setores: Vendas, Suporte e Financeiro.”
+- “No meu chatbot de triagem, troque a mensagem de boas-vindas.”
+
 ## Acesso
 
 - Ao conectar, você entra com o seu usuário da Zely e escolhe a empresa. O assistente só vê e altera o que o seu usuário pode ver e alterar.
