@@ -113,7 +113,7 @@ Chama uma integração da empresa (um sistema externo) e guarda a resposta em um
 
 | Campo | Obrigatório | Limite | O que é |
 |---|---|---|---|
-| `integrationId` | sim | — | ID de uma integração da empresa (veja get_chatbot_guide). Só os IDs devolvidos em `references.integrations`. |
+| `integrationId` | sim | — | ID de uma integração da empresa (os de get_chatbot_guide). Só os IDs devolvidos em `references.integrations`. |
 | `config.method` | sim | — | Método HTTP da chamada. Um de: GET, POST, PUT, PATCH, DELETE. |
 | `config.path` | sim | até 4096 caracteres | Caminho relativo à URL da integração, começando com "/". Aceita variáveis no formato {{variavel}}, ex.: {{firstName}} (primeiro nome do cliente). Relativo à URL da integração: começa com uma única "/" (ex.: `/pedidos/{{codigo}}`). Uma URL completa é recusada. |
 | `config.saveAs` | sim | 1 a 255 caracteres | Nome da variável que guarda a resposta. |
@@ -154,7 +154,7 @@ Envia um formulário do WhatsApp (um Flow) e guarda as respostas em uma variáve
 
 | Campo | Obrigatório | Limite | O que é |
 |---|---|---|---|
-| `whatsappFlowId` | sim | — | ID de um WhatsApp Flow publicado (veja get_chatbot_guide). Só os IDs devolvidos em `references.flows`. |
+| `whatsappFlowId` | sim | — | ID de um WhatsApp Flow publicado (os de get_chatbot_guide). Só os IDs devolvidos em `references.flows`. |
 | `config.body` | sim | 1 a 1024 caracteres | Texto da mensagem (1 a 1024 caracteres). |
 | `config.cta` | sim | 1 a 30 caracteres | Texto do botão (1 a 30 caracteres). |
 | `config.saveAs` | sim | 1 a 255 caracteres | Nome da variável que guarda as respostas. Não pode começar com "_" (nomes reservados). |

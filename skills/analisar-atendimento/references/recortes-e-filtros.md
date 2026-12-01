@@ -23,7 +23,7 @@
 
 - `preset`: um de `today`, `yesterday`, `last_7d`, `last_30d`, `this_month`, `last_month`, `last_90d`.
 - ou `start` e `end`: datas no formato `AAAA-MM-DD`, as duas incluídas.
-- Período no fuso da empresa. Use preset (today, yesterday, last_7d, last_30d, this_month, last_month, last_90d) ou start e end (YYYY-MM-DD, inclusivos). Padrão: last_30d.
+- Período no fuso da empresa: um preset (today, yesterday, last_7d, last_30d, this_month, last_month, last_90d) ou start e end (YYYY-MM-DD, inclusivos). Padrão: last_30d.
 
 ## Filtros (`filters`)
 
