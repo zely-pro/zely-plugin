@@ -17,7 +17,7 @@ O significado exato de cada métrica está em [references/metricas.md](reference
 
 ## Antes de começar: você tem as ferramentas?
 
-- **Nenhuma ferramenta da Zely disponível** (`get_service_summary`, `list_metrics`): o conector não está ligado. Diga ao usuário para adicionar o conector da Zely, endereço `https://mcp.aws.zely.pro/mcp`, e entrar com o usuário dele da Zely. Sem isso você pode explicar o que cada métrica significa, mas **não tem número nenhum**: não estime, não dê exemplos com valores.
+- **Nenhuma ferramenta da Zely disponível** (`get_service_summary`, `list_metrics`): o conector não está ligado. Diga ao usuário para adicionar o conector da Zely, endereço `https://mcp.zely.pro/mcp`, e entrar com o usuário dele da Zely. Sem isso você pode explicar o que cada métrica significa, mas **não tem número nenhum**: não estime, não dê exemplos com valores.
 - **Falta `list_service_tickets` ou `get_service_ticket`:** a conexão não tem acesso aos registros de atendimento. Os números agregados continuam disponíveis; diga que não dá para abrir os atendimentos individuais por aqui.
 - **Uma ferramenta recusa por permissão:** diga qual dado ficou de fora e que o acesso depende do perfil do usuário na Zely.
 

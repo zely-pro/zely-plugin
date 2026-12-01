@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "zely": { "type": "http", "url": "https://mcp.aws.zely.pro/mcp" }
+    "zely": { "type": "http", "url": "https://mcp.zely.pro/mcp" }
   }
 }

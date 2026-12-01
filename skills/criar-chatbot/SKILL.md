@@ -17,7 +17,7 @@ Um chatbot da Zely é um fluxo que conversa com o cliente no WhatsApp **antes** 
 
 ## Antes de começar: você tem as ferramentas?
 
-- **Nenhuma ferramenta da Zely disponível** (`list_chatbots`, `get_chatbot_guide`): o conector não está ligado. Diga ao usuário para adicionar o conector da Zely, endereço `https://mcp.aws.zely.pro/mcp`, e entrar com o usuário dele da Zely. Sem isso você pode explicar e desenhar um fluxo em texto, mas não ver nem salvar nada. Não responda como se tivesse consultado a empresa.
+- **Nenhuma ferramenta da Zely disponível** (`list_chatbots`, `get_chatbot_guide`): o conector não está ligado. Diga ao usuário para adicionar o conector da Zely, endereço `https://mcp.zely.pro/mcp`, e entrar com o usuário dele da Zely. Sem isso você pode explicar e desenhar um fluxo em texto, mas não ver nem salvar nada. Não responda como se tivesse consultado a empresa.
 - **Só ferramentas de leitura** (faltam `create_chatbot`, `update_chatbot`, `save_chatbot_graph`): a conexão foi autorizada sem permissão de alterar. Explique como resolver: remover a conexão da Zely no assistente, conectar de novo e, na tela de autorização da Zely, marcar **Permitir alterações**. Essa opção só aparece para quem pode gerenciar chatbots na Zely; se não aparecer, o usuário precisa pedir essa permissão a um administrador. Enquanto isso, mostre o fluxo proposto em texto e deixe claro que **nada foi criado nem salvo**. Não tente outro caminho para salvar.
 
 ## Método de trabalho

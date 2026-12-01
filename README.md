@@ -7,7 +7,7 @@ Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa n
 
 ## O que vem no plugin
 
-- O conector do servidor MCP da Zely: `https://mcp.aws.zely.pro/mcp`.
+- O conector do servidor MCP da Zely: `https://mcp.zely.pro/mcp`.
 - Duas habilidades, em `skills/`: `criar-chatbot` e `analisar-atendimento`.
 
 ## Exemplos do que pedir
@@ -27,7 +27,7 @@ Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa n
 
 ## Dados e privacidade
 
-- O plugin não executa nada no seu computador. Ele só fala com o servidor da Zely, em `https://mcp.aws.zely.pro`, com a autorização que você deu.
+- O plugin não executa nada no seu computador. Ele só fala com o servidor da Zely, em `https://mcp.zely.pro`, com a autorização que você deu.
 - O assistente recebe o que pede às ferramentas: os números do atendimento, registros de atendimentos (que podem trazer o nome e o telefone do contato) e a configuração dos seus chatbots. O texto das conversas só é enviado se a sua empresa tiver liberado esse acesso na Zely.
 - Esses dados passam a fazer parte da sua conversa com o assistente e seguem os termos do serviço de IA que você usa.
 - A Zely registra cada chamada feita pelo assistente (qual ferramenta, quando e por qual usuário) para auditoria.
