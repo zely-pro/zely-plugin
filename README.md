@@ -1,14 +1,16 @@
 # Zely
 
-Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa na Zely e ensina o assistente a fazer duas coisas bem:
+Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa na Zely e ensina o assistente a:
 
 - **Criar e editar chatbots de atendimento**: o que é um chatbot, cada bloco e as opções de cada um, como combiná-los, com exemplos prontos.
 - **Analisar o atendimento**: o que cada métrica mede, que pergunta ela responde e como cruzar métricas com recortes (fila, atendente, horário, motivo, satisfação).
+- **Investigar os motivos**: achar os problemas concretos por trás dos motivos de contato e das reclamações, com exemplos, e propor ações.
+- **Diagnosticar a equipe**: quem precisa de atenção, por quê, e um plano de orientação por pessoa, separando o que é da pessoa do que é do processo.
 
 ## O que vem no plugin
 
 - O conector do servidor MCP da Zely: `https://mcp.zely.pro/mcp`.
-- Duas habilidades, em `skills/`: `criar-chatbot` e `analisar-atendimento`.
+- Quatro habilidades, em `skills/`: `criar-chatbot`, `analisar-atendimento`, `investigar-motivos` e `diagnosticar-equipe`.
 
 ## Exemplos do que pedir
 

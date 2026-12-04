@@ -29,6 +29,8 @@ O significado exato de cada métrica está em [references/metricas.md](reference
 4. **Consulte e leia o resultado inteiro**, inclusive `period`, `definitions` e `truncated`.
 5. **Responda** seguindo as regras abaixo. Ofereça, no fim, **um** próximo passo útil (ex.: quebrar por atendente ou por motivo).
 
+Se a pergunta for por que algo acontece ou o que fazer, siga a skill investigar-motivos (motivos e reclamações) ou diagnosticar-equipe (atendentes).
+
 Métricas e recortes aceitos por `analyze_service_tickets`: [references/metricas.md](references/metricas.md) e [references/recortes-e-filtros.md](references/recortes-e-filtros.md). `list_metrics` devolve a mesma lista direto do servidor; chame se precisar confirmar.
 
 ## Regras para responder
