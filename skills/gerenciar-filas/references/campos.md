@@ -1,0 +1,110 @@
+<!-- GERADO de backend/src/mcp/guides/queueCatalog.ts. Não edite este arquivo: altere a origem e rode "npm run plugin:generate" em backend/. -->
+
+# O que uma fila tem
+
+Cada seção é um recurso de uma fila de atendimento. “Campo” é o nome usado em `create_queue`, `update_queue` e no resultado de `get_queue`. O que o assistente só mostra é alterado no app da Zely ou, no caso dos atendentes, pelas ferramentas de usuários.
+
+## Nome
+
+Campo: `name`. Pelo assistente: altera.
+
+Nome da fila, como aparece para os atendentes e nos relatórios.
+
+**Regra:** Único na empresa. De 2 a 50 caracteres.
+
+## Cor
+
+Campo: `color`. Pelo assistente: altera.
+
+Cor que identifica a fila nas conversas e nos painéis.
+
+**Regra:** Formato #RRGGBB (ex.: #2563EB). Única na empresa: duas filas não podem ter a mesma cor.
+
+**Cuidados:**
+- Antes de escolher, veja as cores já usadas em list_queues; uma cor repetida é recusada.
+
+## Horário de atendimento
+
+Campo: `schedules`. Pelo assistente: altera.
+
+Os dias e horários em que a fila atende. Fora deles, a conversa vai para a fila de fora do horário (outOfHoursQueueId), se houver.
+
+**Regra:** Os sete dias (monday a sunday), cada um com open true ou false; um dia aberto tem startTime e endTime em HH:mm. endTime menor que startTime: o horário vira a noite e vale até a manhã seguinte. Para o dia inteiro, use 00:00 a 23:59.
+
+**Cuidados:**
+- Nos minutos exatos de abertura e de fechamento a fila conta como fechada: das 08:00 às 18:00 ela atende de 08:01 a 17:59. Por isso duas filas que se revezam (uma até as 18:00, outra a partir das 18:00) deixam esses minutos sem fila, e um dia de 00:00 a 23:59 fica fechado na virada.
+- Enviar schedules troca a semana inteira: leia o horário atual com get_queue e altere só os dias pedidos.
+- Uma fila criada sem schedules recebe o horário padrão do app: segunda a sexta das 08:00 às 18:00, sábado das 08:00 às 12:00, domingo fechado.
+- Um horário que vira a noite cobre a manhã do dia seguinte mesmo que esse dia esteja fechado, e também a madrugada do próprio dia: com 22:00 às 06:00 na sexta, a fila atende na sexta até as 06:00, fecha, e volta das 22:00 até as 06:00 de sábado.
+
+## Fuso horário
+
+Campo: `timezone`. Pelo assistente: altera.
+
+Fuso em que o horário de atendimento é lido. Sem fuso definido, vale o de Brasília (America/Sao_Paulo).
+
+**Regra:** Um destes: America/Noronha, America/Sao_Paulo, America/Manaus, America/Rio_Branco.
+
+## Fila de fora do horário
+
+Campo: `outOfHoursQueueId`. Pelo assistente: altera.
+
+Outra fila da empresa que recebe a conversa quando esta fila está fechada. Em geral é a fila em que um agente de IA atende à noite e no fim de semana.
+
+**Regra:** ID de uma fila da empresa (os de list_queues), diferente desta e sem formar ciclo.
+
+**Cuidados:**
+- A fila de fora do horário também tem horário próprio: se ela estiver fechada no mesmo momento, a conversa fica sem fila. Deixe-a aberta no período em que a fila principal fecha.
+- Sem fila de fora do horário, a conversa que chega com a fila fechada fica sem fila.
+
+## Fila de transbordo
+
+Campo: `overflowQueueId`. Pelo assistente: altera.
+
+Outra fila da empresa para onde a conversa vai quando o agente de IA desta fila passa o atendimento para pessoas.
+
+**Regra:** ID de uma fila da empresa (os de list_queues), diferente desta e sem formar ciclo.
+
+**Cuidados:**
+- Só tem efeito em fila com agente de IA (aiAgent). Sem fila de transbordo, o agente não tem para quem passar a conversa.
+
+## Encerramento automático
+
+Campo: `expiresTicket`. Pelo assistente: altera.
+
+Minutos sem nenhuma mensagem até a conversa ser encerrada sozinha. Sem valor definido, vale 12 horas (720). Em conexões com distribuição automática de filas, a conversa em que o cliente espera resposta só é encerrada depois de pelo menos 72 horas.
+
+**Regra:** Número inteiro de minutos. De 1 a 43200.
+
+**Cuidados:**
+- Não existe “nunca encerrar”: o maior valor aceito são 30 dias (43200).
+
+## Saudação da fila
+
+Campo: `greetingMessage`. Pelo assistente: só mostra.
+
+Texto enviado ao cliente quando um chatbot encaminha a conversa para esta fila e o bloco de encaminhamento não tem mensagem própria. Não aparece na tela da fila no app e não é alterado por aqui; vazio na maioria das filas.
+
+## Ordem
+
+Campo: `orderQueue`. Pelo assistente: só mostra.
+
+Posição da fila entre as filas de uma mesma conexão: a de menor número vem primeiro. Não aparece na tela da fila no app e não é alterada por aqui; vazia na maioria das filas.
+
+## Atendentes
+
+Campo: `attendants`. Pelo assistente: só mostra.
+
+Quem atende a fila. É o que decide quais conversas cada pessoa vê. Um usuário desativado continua na lista, com active falso, e não conta como atendente. Colocar ou tirar alguém de uma fila é gestão de usuários: use update_queue_members ou update_user.
+
+## Conexões
+
+Campo: `connections`. Pelo assistente: só mostra.
+
+Os números (conexões) ligados à fila. A ligação é feita no app, em Conexões: ela muda quem enxerga as conversas daquele número.
+
+## Agente de IA
+
+Campo: `aiAgent`. Pelo assistente: só mostra.
+
+O agente de IA que atende as conversas da fila, quando há um. É escolhido no app, na tela da fila.
