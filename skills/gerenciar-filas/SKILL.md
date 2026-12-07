@@ -17,7 +17,7 @@ Uma fila organiza o atendimento: cada conversa fica em uma fila, e as pessoas qu
 ### “Setor” pode ser duas coisas
 
 - Quando o usuário fala em setor ou departamento **de atendimento** (o lugar para onde a conversa vai, com horário e atendentes), é uma **fila**. Crie a fila e chame-a de fila na resposta: é em **Filas** que ele vai encontrá-la no app.
-- A Zely também tem a tela **Setores**: equipes com seus membros e a carteira de contatos de cada uma. Isso não é fila e não é alterado por aqui. Se o pedido falar em carteira, contatos do setor, equipe de vendas ou importar setores, diga que é feito no app, em Setores, e pergunte se ele também quer uma fila.
+- A Zely também tem a tela **Setores**: equipes com seus membros e a carteira de contatos de cada uma. Isso não é fila. Se o pedido falar em carteira, contatos do setor, equipe de vendas ou importar setores, use a habilidade de setores (gerenciar-setores) e pergunte se ele também quer uma fila.
 - Se não der para saber qual dos dois, pergunte antes de criar.
 
 ## Antes de começar: você tem as ferramentas?

@@ -12,7 +12,7 @@ Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa n
 ## O que vem no plugin
 
 - O conector do servidor MCP da Zely: `https://mcp.zely.pro/mcp`.
-- Seis habilidades, em `skills/`: `criar-chatbot`, `analisar-atendimento`, `investigar-motivos`, `diagnosticar-equipe`, `gerenciar-filas` e `gerenciar-usuarios`.
+- Sete habilidades, em `skills/`: `criar-chatbot`, `analisar-atendimento`, `investigar-motivos`, `diagnosticar-equipe`, `gerenciar-filas`, `gerenciar-usuarios` e `gerenciar-setores`.
 
 ## Exemplos do que pedir
 
@@ -28,7 +28,7 @@ Plugin da Zely para assistentes de IA. Ele conecta o assistente à sua empresa n
 ## Acesso
 
 - Ao conectar, você entra com o seu usuário da Zely e escolhe a empresa. O assistente só vê e altera o que o seu usuário pode ver e alterar.
-- Para o assistente criar e editar chatbots e filas, marque **Permitir alterações** na tela de autorização. Para convidar pessoas e alterar usuários, marque **Permitir gerenciar usuários**. Sem essas opções ele só consulta.
+- Para o assistente criar e editar chatbots, filas e setores, marque **Permitir alterações** na tela de autorização. Para convidar pessoas, alterar usuários e mudar a equipe de um setor, marque **Permitir gerenciar usuários**. Sem essas opções ele só consulta.
 - Por segurança, o assistente nunca dá a ninguém um perfil que gerencia usuários (como Administrador), não altera o seu próprio acesso e não exclui usuários. Cada convite, mudança de perfil e desativação feitos pelo assistente é avisado a quem gerencia usuários na empresa.
 - Publicar um chatbot e atribuí-lo a uma conexão continuam sendo feitos por você, no app da Zely.
 - O servidor MCP precisa estar habilitado para a sua empresa. Se a tela de autorização não listar a empresa, fale com o suporte da Zely.
