@@ -19,7 +19,7 @@ Acesso total à conta: gerencia usuários, perfis, conexões, filas, configuraç
 - **Conexões:** Gerenciar conexões, Ver conexões, Ver saúde das conexões
 - **Configurações:** Editar marca do app do cliente, Gerenciar configurações
 - **Consumo e faturamento:** Comprar pacotes de consumo, Ver consumo e faturas
-- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar fontes de campos de contato, Gerenciar listas de contatos, Ver contatos (Todos), Ver listas de contatos (Todas), Ver painel de ações de contato, Vincular contatos
+- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar fontes de campos de contato, Gerenciar listas de contatos, Gerenciar segmentos, Gerenciar tipos de evento, Registrar eventos de contato, Ver contatos (Todos), Ver listas de contatos (Todas), Ver painel de ações de contato, Ver segmentos, Vincular contatos
 - **Conteúdo:** Gerenciar biblioteca de mídia, Gerenciar listas de arquivos, Gerenciar respostas rápidas, Ver biblioteca de mídia, Ver listas de arquivos, Ver respostas rápidas
 - **Etiquetas:** Criar etiquetas, Editar etiquetas, Excluir etiquetas, Ver etiquetas
 - **Filas:** Gerenciar filas, Ver filas
@@ -45,7 +45,7 @@ Atende os tickets da sua conexão e os não atribuídos, envia mensagens e campa
 - **Campanhas:** Enviar e cancelar campanhas, Gerenciar campanhas, Ver campanhas (Próprias), Ver modelos de mensagem
 - **Chat interno:** Usar o chat interno
 - **Conexões:** Ver conexões
-- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Ver contatos (Seus setores), Ver listas de contatos (Próprias), Vincular contatos
+- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Registrar eventos de contato, Ver contatos (Seus setores), Ver listas de contatos (Próprias), Vincular contatos
 - **Conteúdo:** Gerenciar biblioteca de mídia, Gerenciar respostas rápidas, Ver biblioteca de mídia, Ver listas de arquivos, Ver respostas rápidas
 - **Etiquetas:** Criar etiquetas, Excluir etiquetas, Ver etiquetas
 - **Filas:** Ver filas
@@ -70,7 +70,7 @@ Mesmo acesso do Atendente, mais a gestão do Zely App.
 - **Campanhas:** Enviar e cancelar campanhas, Gerenciar campanhas, Ver campanhas (Próprias), Ver modelos de mensagem
 - **Chat interno:** Usar o chat interno
 - **Conexões:** Ver conexões
-- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Ver contatos (Seus setores), Ver listas de contatos (Próprias), Vincular contatos
+- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Gerenciar segmentos, Registrar eventos de contato, Ver contatos (Seus setores), Ver listas de contatos (Próprias), Ver segmentos, Vincular contatos
 - **Conteúdo:** Gerenciar biblioteca de mídia, Gerenciar respostas rápidas, Ver biblioteca de mídia, Ver listas de arquivos, Ver respostas rápidas
 - **Etiquetas:** Criar etiquetas, Excluir etiquetas, Ver etiquetas
 - **Filas:** Ver filas
@@ -96,7 +96,7 @@ Só existe em empresas que são a matriz de uma rede; nelas, vê também os dado
 - **Campanhas:** Enviar e cancelar campanhas, Gerenciar campanhas, Ver campanhas (Próprias), Ver modelos de mensagem
 - **Chat interno:** Usar o chat interno
 - **Conexões:** Ver conexões
-- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Ver contatos (Seus setores), Ver listas de contatos (Próprias), Vincular contatos
+- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Gerenciar segmentos, Registrar eventos de contato, Ver contatos (Seus setores), Ver listas de contatos (Próprias), Ver segmentos, Vincular contatos
 - **Conteúdo:** Gerenciar biblioteca de mídia, Gerenciar respostas rápidas, Ver biblioteca de mídia, Ver listas de arquivos, Ver respostas rápidas
 - **Etiquetas:** Criar etiquetas, Excluir etiquetas, Ver etiquetas
 - **Filas:** Ver filas
@@ -121,7 +121,7 @@ Líder de equipe: vê e atua em todos os atendimentos, contatos e campanhas da c
 - **Campanhas:** Enviar e cancelar campanhas, Gerenciar campanhas, Ver campanhas (Todas), Ver modelos de mensagem
 - **Chat interno:** Usar o chat interno
 - **Conexões:** Ver conexões, Ver saúde das conexões
-- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Ver contatos (Todos), Ver listas de contatos (Todas), Ver painel de ações de contato, Vincular contatos
+- **Contatos:** Exportar contatos, Gerenciar contatos, Gerenciar listas de contatos, Gerenciar segmentos, Registrar eventos de contato, Ver contatos (Todos), Ver listas de contatos (Todas), Ver painel de ações de contato, Ver segmentos, Vincular contatos
 - **Conteúdo:** Gerenciar biblioteca de mídia, Gerenciar respostas rápidas, Ver biblioteca de mídia, Ver listas de arquivos, Ver respostas rápidas
 - **Etiquetas:** Criar etiquetas, Editar etiquetas, Excluir etiquetas, Ver etiquetas
 - **Filas:** Ver filas
@@ -148,7 +148,7 @@ Visão somente leitura de toda a conta, para donos e diretores: atendimentos, co
 - **Chat interno:** Usar o chat interno
 - **Conexões:** Ver conexões, Ver saúde das conexões
 - **Consumo e faturamento:** Ver consumo e faturas
-- **Contatos:** Ver contatos (Todos), Ver listas de contatos (Todas), Ver painel de ações de contato
+- **Contatos:** Ver contatos (Todos), Ver listas de contatos (Todas), Ver painel de ações de contato, Ver segmentos
 - **Conteúdo:** Ver biblioteca de mídia, Ver listas de arquivos, Ver respostas rápidas
 - **Etiquetas:** Ver etiquetas
 - **Filas:** Ver filas
