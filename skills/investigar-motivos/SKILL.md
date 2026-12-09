@@ -41,7 +41,7 @@ Termine com **um** próximo passo (ex.: “quer que eu monte o ramo do chatbot p
 ## Regras
 
 - Diga sempre o período e a amostra. Só números que as ferramentas devolveram; uma conta sua é marcada como aproximada.
-- Grupos com menos de 30 atendimentos não sustentam conclusão: mostre e avise.
+- Grupos com menos de 30 atendimentos não sustentam conclusão: mostre e avise. Na insatisfação, a base é `classified_count`.
 - Motivo e satisfação são avaliações da IA e podem errar. Se uma explicação não combina com o motivo, diga.
 - Não afirme causa: “acompanha”, não “causou”.
 - Uma recomendação sem evidência não entra.

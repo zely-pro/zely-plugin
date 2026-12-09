@@ -37,7 +37,7 @@ Métricas e recortes aceitos por `analyze_service_tickets`: [references/metricas
 
 - **Diga sempre o período e a amostra:** as datas que a ferramenta usou e quantos atendimentos entraram na conta.
 - **Só números que a ferramenta devolveu.** Se você calcular algo a partir deles (uma média por dia, uma quantidade a partir de um percentual), diga que é uma conta sua e que é aproximada. Nunca preencha um número que falta.
-- **Amostra pequena não é conclusão.** Com menos de uns 30 atendimentos em um grupo, mostre o número e avise que é pouco para concluir. Não faça ranking com grupos assim.
+- **Amostra pequena não é conclusão.** Com menos de uns 30 atendimentos em um grupo, mostre o número e avise que é pouco para concluir. Para satisfação, a base é `classified_count` (os atendimentos que a IA avaliou), não `count`. Não faça ranking com grupos assim.
 - **Olhe `unclassifiable_pct` antes de falar de satisfação.** Se a maior parte não foi classificada, a satisfação descreve poucos atendimentos: diga quantos. `get_service_summary` não devolve `unclassifiable_pct` nem quantos foram classificados; quando a satisfação for o centro da resposta, chame `get_satisfaction_breakdown`.
 - **Variação de percentual se fala em pontos percentuais.** Satisfação de 76,9% para 71,4% caiu 5,5 pontos percentuais. Não use para isso o `deltaPct` do resumo, que é a variação relativa (ali seria -7,2%) e confunde. Para contagens e tempos, a variação relativa serve.
 - **Período incompleto:** “este mês” e “hoje” ainda estão em andamento. Diga isso ao comparar com um período fechado, e compare médias por dia quando os períodos têm tamanhos diferentes.

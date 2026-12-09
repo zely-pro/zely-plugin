@@ -42,7 +42,7 @@ Depois, as ações de processo que valem para a equipe toda. Termine com **um** 
 ## Regras
 
 - Diga sempre o período e quantos atendimentos entraram na conta de cada pessoa.
-- Menos de 30 atendimentos não sustenta conclusão sobre uma pessoa.
+- Menos de 30 atendimentos não sustenta conclusão sobre uma pessoa. Na satisfação, conte os avaliados (`classified_count`), não o total.
 - Satisfação e motivo são avaliações da IA e podem errar; uma pessoa não é julgada por um atendimento.
 - Não afirme causa: “acompanha”, não “causou”.
 - Uma recomendação sem evidência não entra.

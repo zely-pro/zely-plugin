@@ -19,3 +19,5 @@ As chaves abaixo são as aceitas em `metrics` por `analyze_service_tickets`. As 
 | `satisfied_pct` | Satisfação | percentual | % de atendimentos avaliados pela IA como Satisfeito ou Muito Satisfeito, entre os classificáveis. |
 | `dissatisfied_pct` | Insatisfação | percentual | % de atendimentos avaliados como Insatisfeito ou Muito Insatisfeito, entre os classificáveis. |
 | `unclassifiable_pct` | Não classificáveis | percentual | % dos atendimentos analisados em que não foi possível avaliar a satisfação. |
+| `classified_count` | Atendimentos avaliados | contagem | Atendimentos com satisfação avaliada pela IA: a base de satisfied_pct e dissatisfied_pct. Com menos de 30, os percentuais não sustentam conclusões. |
+| `analyzed_count` | Atendimentos analisados | contagem | Atendimentos que a IA analisou, avaliáveis ou não: a base de unclassifiable_pct. Os demais não foram analisados (em empresas Boticário, só conversas com revendedoras são analisadas). |
