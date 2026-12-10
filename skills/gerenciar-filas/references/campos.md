@@ -101,7 +101,7 @@ Quem atende a fila. É o que decide quais conversas cada pessoa vê. Um usuário
 
 Campo: `connections`. Pelo assistente: só mostra.
 
-Os números (conexões) ligados à fila. A ligação é feita no app, em Conexões: ela muda quem enxerga as conversas daquele número.
+Os números (conexões) ligados à fila. A ligação é feita no app, em Conexões: quando nenhum chatbot encaminha a conversa, as conversas novas daquele número entram na primeira fila ligada a ele. A ligação não muda quem enxerga as conversas: os atendentes da fila veem as conversas que estão na fila.
 
 ## Agente de IA
 
