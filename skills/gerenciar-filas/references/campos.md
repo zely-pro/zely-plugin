@@ -2,7 +2,7 @@
 
 # O que uma fila tem
 
-Cada seção é um recurso de uma fila de atendimento. “Campo” é o nome usado em `create_queue`, `update_queue` e no resultado de `get_queue`. O que o assistente só mostra é alterado no app da Zely ou, no caso dos atendentes, pelas ferramentas de usuários.
+Cada seção é um recurso de uma fila de atendimento. “Campo” é o nome usado em `create_queue` e `update_queue`; no resultado de `get_queue`, as filas ligadas e a integração vêm com id e nome. O que o assistente só mostra é alterado no app da Zely ou, no caso dos atendentes, pelas ferramentas de usuários.
 
 ## Nome
 
@@ -61,12 +61,12 @@ Outra fila da empresa que recebe a conversa quando esta fila está fechada. Em g
 
 Campo: `overflowQueueId`. Pelo assistente: altera.
 
-Outra fila da empresa para onde a conversa vai quando o agente de IA desta fila passa o atendimento para pessoas.
+Outra fila da empresa para onde a conversa vai quando o agente de IA desta fila passa o atendimento para pessoas. É o destino padrão ("atendente"); a integração pode ter outros, como um SAC (set_transfer_destinations).
 
 **Regra:** ID de uma fila da empresa (os de list_queues), diferente desta e sem formar ciclo.
 
 **Cuidados:**
-- Só tem efeito em fila com agente de IA (aiAgent). Sem fila de transbordo, o agente não tem para quem passar a conversa.
+- Só tem efeito em fila com integração (integrationId). Sem fila de transbordo, o agente não tem como devolver a conversa ao atendente: só pode passá-la para os destinos de transferência da integração, se houver.
 
 ## Encerramento automático
 
@@ -101,10 +101,18 @@ Quem atende a fila. É o que decide quais conversas cada pessoa vê. Um usuário
 
 Campo: `connections`. Pelo assistente: só mostra.
 
-Os números (conexões) ligados à fila. A ligação é feita no app, em Conexões: quando nenhum chatbot encaminha a conversa, as conversas novas daquele número entram na primeira fila ligada a ele. A ligação não muda quem enxerga as conversas: os atendentes da fila veem as conversas que estão na fila.
+Os números (conexões) ligados à fila. Ligar ou desligar é feito por update_connection_queues (ou no app, em Conexões): quando nenhum chatbot encaminha a conversa, as conversas novas daquele número entram na primeira fila ligada a ele. A ligação não muda quem enxerga as conversas: os atendentes da fila veem as conversas que estão na fila.
 
-## Agente de IA
+## Integração (agente de IA)
 
-Campo: `aiAgent`. Pelo assistente: só mostra.
+Campo: `integrationId`. Pelo assistente: altera.
 
-O agente de IA que atende as conversas da fila, quando há um. É escolhido no app, na tela da fila.
+A integração que atende as conversas da fila antes das pessoas: em geral um agente de IA, às vezes um robô externo (webhook, n8n, Typebot). list_integrations mostra as da empresa. Quando o agente passa a conversa para pessoas, ela vai para a fila de transbordo (overflowQueueId) ou para um dos destinos de transferência da integração (set_transfer_destinations).
+
+**Regra:** ID de uma integração da empresa que possa ser escolhida (assignable em list_integrations). Em update_queue, null tira a integração da fila.
+
+**Cuidados:**
+- Uma integração costuma ser usada por várias filas (uma fila de IA por atendente). Os destinos de transferência são da integração: valem para todas as filas que a usam.
+- Alguns agentes de IA foram ligados pela Zely a uma fila específica: esses não podem ser colocados, trocados nem tirados por aqui (assignable falso).
+- Uma fila que é destino de transferência de alguma integração não pode receber integração: o agente passaria a conversa para outro agente.
+- Fila com integração e sem fila de transbordo: o agente não consegue devolver a conversa ao atendente.
