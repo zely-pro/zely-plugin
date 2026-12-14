@@ -27,7 +27,7 @@ Acesso total à conta: gerencia usuários, perfis, conexões, filas, configuraç
 - **Integrações MCP:** Gerenciar conexões MCP (Todas), Usar o conector MCP
 - **Ligações:** Atender ligações, Fazer ligações, Ouvir gravações e transcrições de ligações
 - **Painéis e relatórios:** Receber o relatório semanal por e-mail, Ver painéis e relatórios, Ver relatório de atendimentos
-- **Qualidade:** Gerenciar categorias de classificação, Gerenciar critérios de satisfação, Gerenciar padrão de qualidade, Receber alertas de falhas críticas, Ver categorias de classificação, Ver critérios de satisfação, Ver qualidade do atendimento
+- **Qualidade:** Gerenciar categorias de classificação, Gerenciar critérios de satisfação, Gerenciar padrão de qualidade, Receber alertas de falhas críticas, Revisar avaliações de qualidade, Ver categorias de classificação, Ver critérios de satisfação, Ver qualidade do atendimento
 - **Setores:** Gerenciar setores, Ver setores (Todos)
 - **Sinais:** Gerenciar sinais, Tratar sinais, Ver sinais
 - **Supervisão:** Atuar na supervisão da base, Ver supervisão da base (Todos)
@@ -128,7 +128,7 @@ Líder de equipe: vê e atua em todos os atendimentos, contatos e campanhas da c
 - **Integrações MCP:** Gerenciar conexões MCP (Próprias)
 - **Ligações:** Atender ligações, Fazer ligações, Ouvir gravações e transcrições de ligações
 - **Painéis e relatórios:** Ver painéis e relatórios, Ver relatório de atendimentos
-- **Qualidade:** Ver categorias de classificação, Ver critérios de satisfação, Ver qualidade do atendimento
+- **Qualidade:** Revisar avaliações de qualidade, Ver categorias de classificação, Ver critérios de satisfação, Ver qualidade do atendimento
 - **Setores:** Ver setores (Todos)
 - **Sinais:** Tratar sinais, Ver sinais
 - **Supervisão:** Atuar na supervisão da base, Ver supervisão da base (Todos)
