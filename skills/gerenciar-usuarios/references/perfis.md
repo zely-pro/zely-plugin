@@ -12,7 +12,7 @@ Acesso total à conta: gerencia usuários, perfis, conexões, filas, configuraç
 
 - **Agendamentos:** Gerenciar agendamentos, Ver agendamentos
 - **Assuntos:** Ver assuntos emergentes
-- **Atendimentos:** Enviar mensagens (Qualquer conexão), Excluir atendimentos e observações, encerrar em massa, Gerenciar atendimentos, Ver atendimentos (Todos)
+- **Atendimentos:** Atribuir atendimentos a outras pessoas, Enviar mensagens (Qualquer conexão), Excluir atendimentos e observações, encerrar em massa, Gerenciar atendimentos, Ver atendimentos (Todos)
 - **Automação:** Gerenciar chatbots, Gerenciar integrações, Gerenciar prompts, Gerenciar WhatsApp Flows, Ver chatbots, Ver integrações, Ver WhatsApp Flows
 - **Campanhas:** Configurar disparos, Disparar sem validar opt-in e limite de ciclo, Enviar e cancelar campanhas, Gerenciar campanhas, Gerenciar modelos de mensagem, Ver campanhas (Todas), Ver modelos de mensagem
 - **Chat interno:** Usar o chat interno
@@ -116,7 +116,7 @@ Líder de equipe: vê e atua em todos os atendimentos, contatos e campanhas da c
 **Pode ser atribuído pelo assistente**, se o seu próprio usuário tiver pelo menos esse acesso.
 
 - **Agendamentos:** Gerenciar agendamentos, Ver agendamentos
-- **Atendimentos:** Enviar mensagens (Qualquer conexão), Gerenciar atendimentos, Ver atendimentos (Todos)
+- **Atendimentos:** Atribuir atendimentos a outras pessoas, Enviar mensagens (Qualquer conexão), Gerenciar atendimentos, Ver atendimentos (Todos)
 - **Automação:** Ver chatbots, Ver integrações, Ver WhatsApp Flows
 - **Campanhas:** Enviar e cancelar campanhas, Gerenciar campanhas, Ver campanhas (Todas), Ver modelos de mensagem
 - **Chat interno:** Usar o chat interno
