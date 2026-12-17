@@ -79,6 +79,18 @@ Minutos sem nenhuma mensagem até a conversa ser encerrada sozinha. Sem valor de
 **Cuidados:**
 - Não existe “nunca encerrar”: o maior valor aceito são 30 dias (43200).
 
+## Limites de espera
+
+Campo: `waitLimits`. Pelo assistente: altera.
+
+Depois de quantos minutos a espera do cliente fica em atenção (warningMinutes) e crítica (criticalMinutes), contando só o tempo com a fila aberta. mode diz de onde vêm os limites: company segue os da empresa, custom usa os desta fila, off não marca nível nenhum nesta fila. Os níveis só aparecem nas empresas em que a Zely ativou o recurso; nas outras, o valor fica guardado sem efeito.
+
+**Regra:** Com mode custom, os dois limites são obrigatórios: minutos inteiros de 1 a 1440, com warningMinutes menor que criticalMinutes. Com company ou off, os minutos desta fila são apagados.
+
+**Cuidados:**
+- Se a empresa não tem limites, uma fila em company também não tem: as esperas aparecem sem nível.
+- Uma fila de fora do horário sem atendentes conta junto com a fila principal dela: valem os limites da principal, e os dela não têm efeito.
+
 ## Saudação da fila
 
 Campo: `greetingMessage`. Pelo assistente: só mostra.

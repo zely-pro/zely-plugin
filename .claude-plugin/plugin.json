@@ -2,7 +2,7 @@
   "name": "zely",
   "displayName": "Zely",
   "description": "Crie chatbots de atendimento, analise os números do seu atendimento, gerencie filas e usuários e configure o atendimento da sua empresa na Zely, conversando com o seu assistente.",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "author": { "name": "Zely", "url": "https://zely.pro" },
   "license": "UNLICENSED",
   "homepage": "https://zely.pro",
