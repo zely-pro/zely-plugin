@@ -33,6 +33,7 @@ Os dias e horários em que a fila atende. Fora deles, a conversa vai para a fila
 
 **Cuidados:**
 - Nos minutos exatos de abertura e de fechamento a fila conta como fechada: das 08:00 às 18:00 ela atende de 08:01 a 17:59. Por isso duas filas que se revezam (uma até as 18:00, outra a partir das 18:00) deixam esses minutos sem fila, e um dia de 00:00 a 23:59 fica fechado na virada.
+- Todos os dias com open false: a fila fica fechada até algum dia voltar a abrir, e o tempo de espera de quem está nela para de contar. Serve para um recesso.
 - Enviar schedules troca a semana inteira: leia o horário atual com get_queue e altere só os dias pedidos.
 - Uma fila criada sem schedules recebe o horário padrão do app: segunda a sexta das 08:00 às 18:00, sábado das 08:00 às 12:00, domingo fechado.
 - Um horário que vira a noite cobre a manhã do dia seguinte mesmo que esse dia esteja fechado, e também a madrugada do próprio dia: com 22:00 às 06:00 na sexta, a fila atende na sexta até as 06:00, fecha, e volta das 22:00 até as 06:00 de sábado.
@@ -78,6 +79,8 @@ Minutos sem nenhuma mensagem até a conversa ser encerrada sozinha. Sem valor de
 
 **Cuidados:**
 - Não existe “nunca encerrar”: o maior valor aceito são 30 dias (43200).
+- Nas empresas em que a Zely ativou o horário de atendimento nos tempos, os minutos só correm com a fila aberta (720 são 12 horas abertas), e a conversa em que o cliente espera resposta não é encerrada por este limite: ela fecha depois de 5 dias de atendimento sem resposta, ou do número de dias definido nas configurações da empresa. Numa fila com todos os dias fechados, os minutos correm direto e o cliente que espera fica por 30 dias.
+- Nessas empresas, uma fila de fora do horário sem atendentes usa o limite e o horário da fila principal dela.
 
 ## Limites de espera
 
