@@ -92,6 +92,41 @@ Com true, a conversa que chega às pessoas com a fila fechada fica aguardando a 
 - Uma resposta enviada pelo celular não é bloqueada.
 - Com todos os dias fechados, a conversa aguarda até alguém abrir um dia: não há próxima abertura.
 
+## Distribuição automática
+
+Campo: `autoAssign`. Pelo assistente: altera.
+
+Com isso ligado, cada conversa da fila em que o cliente espera vai automaticamente para um atendente da fila que esteja online, sem pausa e abaixo do limite. Só em filas sem IA.
+
+**Regra:** true ou false. Sem valor definido, false. Com true, maxOpenPerUser é obrigatório e a fila precisa ter horário de atendimento (schedules).
+
+**Cuidados:**
+- Recebe quem tem menos conversas abertas; no empate, quem recebeu há mais tempo.
+- Uma fila de fora do horário sem atendentes usada por mais de uma fila fica fora da distribuição: as conversas que chegam nela esperam alguém assumir.
+- Com a fila fechada, sem ninguém online ou com todos no limite, a conversa espera na fila, e os atendentes continuam podendo assumi-la.
+- Só tem efeito nas empresas em que a Zely ativou a distribuição automática.
+
+## Limite de conversas por pessoa
+
+Campo: `maxOpenPerUser`. Pelo assistente: altera.
+
+O máximo de conversas abertas que cada pessoa mantém, contando todas as filas. Obrigatório (1 a 50) quando a distribuição automática está ligada.
+
+**Regra:** Número inteiro. Só vale para a distribuição automática: não impede ninguém de assumir uma conversa. De 1 a 50.
+
+## Mensagem de espera
+
+Campo: `waitingMessage`. Pelo assistente: altera.
+
+Mensagem enviada uma vez ao cliente que entra na fila de espera porque ninguém está disponível. Aceita {{name}}. Vazio: nada é enviado.
+
+**Regra:** Texto. Só é enviada em filas com distribuição automática, abertas. No máximo 1000.
+
+**Cuidados:**
+- Vai uma vez por conversa, cerca de um minuto depois de o cliente ficar na fila; quem é atendido antes disso não recebe.
+- Não é enviada com a fila fechada: para isso existe a mensagem de fora do horário (outOfHoursMessage).
+- Não conta como resposta: o cliente continua aguardando nos painéis e nas métricas.
+
 ## Fila de transbordo
 
 Campo: `overflowQueueId`. Pelo assistente: altera.
