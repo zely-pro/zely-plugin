@@ -103,8 +103,23 @@ Com isso ligado, cada conversa da fila em que o cliente espera vai automaticamen
 **Cuidados:**
 - Recebe quem tem menos conversas abertas; no empate, quem recebeu há mais tempo.
 - Uma fila de fora do horário sem atendentes usada por mais de uma fila fica fora da distribuição: as conversas que chegam nela esperam alguém assumir.
-- Com a fila fechada, sem ninguém online ou com todos no limite, a conversa espera na fila, e os atendentes continuam podendo assumi-la.
+- Com a fila fechada, sem ninguém online ou com todos no limite, a conversa espera na fila, e os atendentes continuam podendo assumi-la (a não ser que a fila use membersSeeOwnOnly).
 - Só tem efeito nas empresas em que a Zely ativou a distribuição automática.
+
+## Cada um vê só as próprias conversas
+
+Campo: `membersSeeOwnOnly`. Pelo assistente: altera.
+
+Com true, quem não pode atribuir conversas vê, abre e responde nesta fila apenas as conversas atribuídas a si; as que esperam ficam visíveis só para quem pode atribuir (administradores, supervisores). Vale com ou sem distribuição automática. Só em filas sem IA.
+
+**Regra:** true ou false. Sem valor definido, false.
+
+**Cuidados:**
+- Sem distribuição automática, alguém que pode atribuir precisa entregar cada conversa: os atendentes não conseguem assumir.
+- Vale também para quem não é da fila e chegaria à conversa pela própria conexão ou por um setor.
+- Uma fila de fora do horário sem atendentes, usada por uma só fila, segue a opção dessa fila.
+- Conversas sem fila não são afetadas.
+- Só pode ser ligada nas empresas em que a Zely ativou a opção.
 
 ## Limite de conversas por pessoa
 
