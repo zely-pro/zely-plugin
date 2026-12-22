@@ -58,6 +58,40 @@ Outra fila da empresa que recebe a conversa quando esta fila está fechada. Em g
 - A fila de fora do horário também tem horário próprio: se ela estiver fechada no mesmo momento, a conversa fica sem fila. Deixe-a aberta no período em que a fila principal fecha.
 - Sem fila de fora do horário, a conversa que chega com a fila fechada fica sem fila.
 
+## Mensagem fora do horário
+
+Campo: `outOfHoursMessage`. Pelo assistente: altera.
+
+Texto enviado ao cliente que espera atendimento com a fila fechada: quando ele escreve, quando o agente de IA passa a conversa para esta fila e quando a fila fecha com ele esperando. Vai uma vez por conversa a cada período fechado. {{opensAt}} vira a próxima abertura (por exemplo, “amanhã às 7h”). Só é enviado nas empresas em que a Zely ativou o horário de atendimento nos tempos; nas outras, o texto fica guardado sem efeito.
+
+**Regra:** Vazio: nenhuma mensagem é enviada. No máximo 1000.
+
+**Cuidados:**
+- Não vai para grupos, Instagram nem o chat do site, nem para quem já está sendo atendido por uma pessoa desde o fechamento.
+- Com todos os dias fechados não há próxima abertura: {{opensAt}} vira “em breve”.
+- Não conta como resposta: o cliente continua esperando.
+
+## Tolerância no fechamento
+
+Campo: `closingGraceMinutes`. Pelo assistente: altera.
+
+Minutos depois do fechamento para a equipe terminar o que já estava em atendimento. Durante eles, quem chegou antes do fechamento ainda não recebe a mensagem fora do horário; quem chega depois recebe na hora. Não muda o horário da fila nem a contagem da espera.
+
+**Regra:** Minutos inteiros. 0: sem tolerância. De 0 a 240.
+
+## Novas conversas aguardam a abertura
+
+Campo: `holdNewWhenClosed`. Pelo assistente: altera.
+
+Com true, a conversa que chega às pessoas com a fila fechada fica aguardando a abertura: aparece separada, por ordem de chegada, e os atendentes não conseguem assumir nem responder antes disso. Administradores e supervisores conseguem. O que já estava em atendimento no fechamento não é afetado. Só tem efeito nas empresas em que a Zely ativou o horário de atendimento nos tempos.
+
+**Regra:** true ou false. Sem valor definido, false.
+
+**Cuidados:**
+- Mudar a conversa para uma fila aberta libera o atendimento na hora.
+- Uma resposta enviada pelo celular não é bloqueada.
+- Com todos os dias fechados, a conversa aguarda até alguém abrir um dia: não há próxima abertura.
+
 ## Fila de transbordo
 
 Campo: `overflowQueueId`. Pelo assistente: altera.
