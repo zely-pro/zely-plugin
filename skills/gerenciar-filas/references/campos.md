@@ -62,7 +62,7 @@ Outra fila da empresa que recebe a conversa quando esta fila está fechada. Em g
 
 Campo: `outOfHoursMessage`. Pelo assistente: altera.
 
-Texto enviado ao cliente que espera atendimento com a fila fechada: quando ele escreve, quando o agente de IA passa a conversa para esta fila e quando a fila fecha com ele esperando. Vai uma vez por conversa a cada período fechado. {{opensAt}} vira a próxima abertura (por exemplo, “amanhã às 7h”). Só é enviado nas empresas em que a Zely ativou o horário de atendimento nos tempos; nas outras, o texto fica guardado sem efeito.
+Texto enviado ao cliente que espera atendimento com a fila fechada: quando ele escreve, quando o agente de IA passa a conversa para esta fila e quando a fila fecha com ele esperando, se ele escreveu ou chegou à equipe nos últimos 30 minutos antes do fechamento. Vai uma vez por conversa a cada período fechado. {{opensAt}} vira a próxima abertura (por exemplo, “amanhã às 7h”). Só é enviado nas empresas em que a Zely ativou o horário de atendimento nos tempos; nas outras, o texto fica guardado sem efeito.
 
 **Regra:** Vazio: nenhuma mensagem é enviada. No máximo 1000.
 
